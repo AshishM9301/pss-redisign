@@ -1,42 +1,81 @@
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Mail } from "lucide-react";
-import Link from "next/link";
+import SectionHeader from "./section-header";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectLabel,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 
 export function CTASection() {
   return (
-    <section id="contact" className="border-t bg-gradient-to-b from-background to-muted/20 py-20 md:py-32">
-      <div className="container px-4">
-        <Card className="mx-auto max-w-3xl border-2">
-          <CardContent className="p-8 text-center md:p-12">
-            <h2 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
-              Ready to Get Started?
-            </h2>
-            <p className="mb-8 text-lg text-muted-foreground">
-              Join thousands of businesses already using PSS Tech to transform
-              their operations.
-            </p>
-            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Button size="lg" asChild>
-                <Link href="/home#contact">
-                  Start Free Trial
-                  <ArrowRight className="ml-2 size-4" />
-                </Link>
-              </Button>
-              <Button size="lg" variant="outline" asChild>
-                <Link href="/home#contact">
-                  <Mail className="mr-2 size-4" />
-                  Contact Sales
-                </Link>
-              </Button>
+    <section id="contact" className="container mx-auto px-3 pb-20 md:pb-32">
+      <div className="flex flex-col gap-4 rounded-md bg-[#161616] p-9">
+        <SectionHeader
+          className="mb-10 max-w-xl"
+          title="Stop Bleeding Margins."
+          description="Get your custom roadmap to reduce costs and scale your workforce today."
+          textClassName="max-w-[420px] mx-auto"
+        />
+        <div className="mx-auto flex w-full max-w-2xl flex-col gap-8 rounded-md bg-[#0c0c0c] px-35 py-18 text-stone-50">
+          <div className="flex w-full max-w-sm items-center gap-5">
+            <div className="grid w-full max-w-sm items-center gap-3">
+              <Label htmlFor="goal">Goal</Label>
+              <Select>
+                <SelectTrigger className="w-[169px]">
+                  <SelectValue
+                    placeholder="Select a goal"
+                    defaultValue="reduce-costs"
+                  />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectGroup>
+                    <SelectLabel>Goals</SelectLabel>
+                    <SelectItem value="reduce-costs">Reduce Costs</SelectItem>
+                    <SelectItem value="scale-team-fast">
+                      Scale Team Fast
+                    </SelectItem>
+                    <SelectItem value="improve-quality">
+                      Improve Quality
+                    </SelectItem>
+                  </SelectGroup>
+                </SelectContent>
+              </Select>
             </div>
-            <p className="mt-6 text-sm text-muted-foreground">
-              No credit card required • 14-day free trial • Cancel anytime
-            </p>
-          </CardContent>
-        </Card>
+            <div className="grid w-full max-w-sm items-center gap-3">
+              <Label htmlFor="email">Company Size</Label>
+              <Select>
+                <SelectTrigger className="w-[169px]">
+                  <SelectValue
+                    placeholder="Select a company size"
+                    defaultValue="1-50"
+                  />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectGroup>
+                    <SelectLabel>Company Size</SelectLabel>
+                    <SelectItem value="1-50">1-50</SelectItem>
+                    <SelectItem value="51-100">50-500</SelectItem>
+                    <SelectItem value="500+">500+</SelectItem>
+                  </SelectGroup>
+                </SelectContent>
+              </Select>
+            </div>
+          </div>
+          <div className="grid w-full max-w-sm items-center gap-3">
+            <Label htmlFor="email">Company email</Label>
+            <Input type="email" id="email" placeholder="name@company.com" />
+          </div>
+          <Button className="mt-4 flex items-center justify-center self-center rounded-sm bg-[#F63A22] px-2.5 py-3 text-base text-white hover:bg-[#B91C1C]">
+            Build My Efficiency Roadmap
+          </Button>
+        </div>
       </div>
     </section>
   );
 }
-

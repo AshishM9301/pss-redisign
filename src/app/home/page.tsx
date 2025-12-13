@@ -1,7 +1,5 @@
 import { HeroSection } from "./_components/hero-section";
 import { FeaturesSection } from "./_components/features-section";
-import { AboutSection } from "./_components/about-section";
-import { StatsSection } from "./_components/stats-section";
 import { CTASection } from "./_components/cta-section";
 import { Footer } from "./_components/footer";
 import { Header } from "./_components/header";
@@ -11,6 +9,7 @@ import FeaturesTwoSection from "./_components/features-two-section";
 import OperationSection from "./_components/operation-section";
 import CaseStudySection from "./_components/case-study-section";
 import CalculatorSection from "./_components/calculator-section";
+import CqSection from "./_components/cq-section";
 
 export default function HomePage() {
   return (
@@ -25,8 +24,7 @@ export default function HomePage() {
         <OperationSection />
         <CaseStudySection />
         <CalculatorSection />
-        <AboutSection />
-        <StatsSection />
+        <CqSection />
         <CTASection />
       </main>
       <Footer />

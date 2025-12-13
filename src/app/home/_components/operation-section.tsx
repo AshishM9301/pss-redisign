@@ -56,16 +56,24 @@ const operations = [
   {
     id: "operation-2",
     buttonTitle: "Technology",
-    title: "Operation 2",
-    description: "Operation 2 description",
+    title: "Scale Your Squad in 72 Hours.",
+    description:
+      "Need Python, React, or SAP experts? Don't wait 6 months. Access top 1% talent immediately. We integrate directly into your Jira/Agile workflow.",
     image: "https://images.unsplash.com/photo-1584827386894-fc939dad6078",
+    benefits: ["Legacy Modernization", "Cloud-Native Development"],
+    actionButtonText: "View Tech Stack",
+    actionButtonHref: "/tech-stack",
   },
   {
     id: "operation-3",
     buttonTitle: "Finance",
-    title: "Operation 3",
-    description: "Operation 3 description",
+    title: "Audit-Ready Financial Ops.",
+    description:
+      "From QuickBooks hosting to complex data entry. We optimize your data supply chain with 99.9% accuracy and full SOX compliance readiness.",
     image: "https://images.unsplash.com/photo-1584827386894-fc939dad6078",
+    benefits: ["Accounts Payable/Receivable", "Data Reconciliation"],
+    actionButtonText: "See Finance Results",
+    actionButtonHref: "/finance-results",
   },
 ];
 

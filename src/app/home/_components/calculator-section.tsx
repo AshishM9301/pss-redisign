@@ -15,7 +15,7 @@ export default function CalculatorSection() {
           title="See How Much You Are Overpaying"
           description="Adjust the slider to see annual savings vs. US hiring."
         />
-        <div className="mx-auto flex w-full max-w-xl flex-col gap-5 rounded-md bg-[#0c0c0c] p-9 text-stone-50">
+        <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 rounded-md bg-[#0c0c0c] p-9 text-stone-50">
           <h4 className="text-center text-base font-medium">
             Number of Employees to Outsource :{" "}
             <span className="text-xl">{value}</span>

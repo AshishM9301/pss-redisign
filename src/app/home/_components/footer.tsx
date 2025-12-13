@@ -1,12 +1,6 @@
-import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
-import {
-  Facebook,
-  Twitter,
-  Linkedin,
-  Github,
-  Mail,
-} from "lucide-react";
+import { Facebook, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import Link from "next/link";
 
 const footerLinks = {
   product: [
@@ -39,56 +33,56 @@ const socialLinks = [
 
 export function Footer() {
   return (
-    <footer className="border-t bg-muted/30">
-      <div className="container px-4 py-12">
-        <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
-          <div>
+    <footer className="bg-[#161616] text-stone-50">
+      <div className="container mx-auto px-4 py-12">
+        <div className="flex justify-between">
+          <div className="max-w-2xs">
             <h3 className="mb-4 text-lg font-semibold">PSS Tech</h3>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-muted-foreground text-sm">
               Building the future of technology, one solution at a time.
             </p>
           </div>
 
-          <div>
+          {/* <div>
             <h4 className="mb-4 text-sm font-semibold">Product</h4>
             <ul className="space-y-2 text-sm">
               {footerLinks.product.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-muted-foreground transition-colors hover:text-foreground"
+                    className="text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.name}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
 
-          <div>
+          {/* <div>
             <h4 className="mb-4 text-sm font-semibold">Company</h4>
             <ul className="space-y-2 text-sm">
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-muted-foreground transition-colors hover:text-foreground"
+                    className="text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.name}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
 
-          <div>
+          <div className="max-w-2xs flex-1">
             <h4 className="mb-4 text-sm font-semibold">Legal</h4>
             <ul className="space-y-2 text-sm">
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-muted-foreground transition-colors hover:text-foreground"
+                    className="text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.name}
                   </Link>
@@ -101,7 +95,7 @@ export function Footer() {
         <Separator className="my-8" />
 
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-          <p className="text-sm text-muted-foreground">
+          <p className="text-muted-foreground text-sm">
             © {new Date().getFullYear()} PSS Tech. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
@@ -111,7 +105,7 @@ export function Footer() {
                 <Link
                   key={social.name}
                   href={social.href}
-                  className="text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
                   aria-label={social.name}
                 >
                   <Icon className="size-5" />
@@ -124,4 +118,3 @@ export function Footer() {
     </footer>
   );
 }
-
