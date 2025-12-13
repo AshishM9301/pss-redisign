@@ -1,13 +1,15 @@
 import React from "react";
+import { cn } from "@/lib/utils";
 
 type Props = {
-  title: string;
+  title: React.ReactNode;
   description: string;
+  className?: string;
 };
 
 const SectionHeader = (props: Props) => {
   return (
-    <div className="mx-auto mb-16 max-w-md">
+    <div className={cn("mx-auto mb-16 max-w-md", props.className)}>
       <h2 className="mb-4 text-center text-3xl leading-none font-medium text-white sm:text-4xl md:text-5xl">
         {props.title}
       </h2>

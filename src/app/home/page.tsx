@@ -7,6 +7,8 @@ import { Footer } from "./_components/footer";
 import { Header } from "./_components/header";
 import { TrustSection } from "./_components/trust-section";
 import { ProblemSection } from "./_components/problem-section";
+import FeaturesTwoSection from "./_components/features-two-section";
+import OperationSection from "./_components/operation-section";
 
 export default function HomePage() {
   return (
@@ -17,6 +19,8 @@ export default function HomePage() {
         <TrustSection />
         <ProblemSection />
         <FeaturesSection />
+        <FeaturesTwoSection />
+        <OperationSection />
         <AboutSection />
         <StatsSection />
         <CTASection />

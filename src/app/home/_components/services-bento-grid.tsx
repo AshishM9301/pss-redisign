@@ -8,9 +8,10 @@ import {
 import { Check } from "lucide-react";
 import { Database, ArrowRightLeft, Zap, Cloud, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 type ServiceFeature = {
-  icon: React.ComponentType<{ className?: string }>;
+  image: string;
   title: string;
   description: string;
   features: string[];
@@ -18,7 +19,7 @@ type ServiceFeature = {
 
 const services: ServiceFeature[] = [
   {
-    icon: Database,
+    image: "/images/window.svg",
     title: "Core Data & Analytics",
     description:
       "Build robust Data Products, Enterprise Data Warehouses (EDW), and Data Lakes that drive smarter decision-making.",
@@ -29,7 +30,7 @@ const services: ServiceFeature[] = [
     ],
   },
   {
-    icon: ArrowRightLeft,
+    image: "/images/profile.svg",
     title: "Data Modernization & Migration",
     description:
       "Accelerate digital transformation. We assess existing infrastructure to ensure a smooth transition from legacy on-premise systems to the cloud.",
@@ -40,7 +41,7 @@ const services: ServiceFeature[] = [
     ],
   },
   {
-    icon: Zap,
+    image: "/images/electric-2.svg",
     title: "AI, Machine Learning & Data Science",
     description:
       "Stay ahead of the curve. Whether you need intelligent chatbots or AI-driven data lakehouses, we deliver tailored automation.",
@@ -51,7 +52,7 @@ const services: ServiceFeature[] = [
     ],
   },
   {
-    icon: Cloud,
+    image: "/images/cloud.svg",
     title: "Cloud Architecture & Security",
     description:
       "Unlock the full potential of the cloud. We build solid foundations focused on security, identity management, and automation.",
@@ -62,7 +63,7 @@ const services: ServiceFeature[] = [
     ],
   },
   {
-    icon: Clock,
+    image: "/images/clock.svg",
     title: "24/7 Managed Services",
     description:
       "Free your internal team from operational complexities. We handle the noise so you can focus on strategic growth.",
@@ -101,8 +102,6 @@ function ServiceCard({
   service: ServiceFeature;
   className?: string;
 }) {
-  const Icon = service.icon;
-
   return (
     <Card
       className={cn(
@@ -111,8 +110,14 @@ function ServiceCard({
       )}
     >
       <CardHeader className="gap-5 pb-4">
-        <div className="mb-4 flex h-12 w-12 shrink-0 items-center justify-center">
-          <Icon className="h-12 w-12 stroke-[1.5] text-[#DC2626]" />
+        <div className="mb-4 flex shrink-0 items-center justify-start">
+          <Image
+            src={service.image}
+            alt={service.title}
+            width={96}
+            height={96}
+            className="h-24 w-24"
+          />
         </div>
         <CardTitle className="mb-3 text-2xl leading-8 font-medium text-stone-50">
           {service.title}
@@ -128,7 +133,7 @@ function ServiceCard({
               key={feature}
               className="flex items-center gap-3 text-sm leading-5 font-medium text-stone-50"
             >
-              <Check className="h-5 w-5 shrink-0 stroke-[2] text-[#DC2626]" />
+              <Check className="h-5 w-5 shrink-0 text-[#DC2626]" />
               <span>{feature}</span>
             </li>
           ))}

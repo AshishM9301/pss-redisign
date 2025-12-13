@@ -10,33 +10,6 @@ import SectionHeader from "./section-header";
 import Image from "next/image";
 import { ServicesBentoGrid } from "@/app/home/_components/services-bento-grid";
 
-const features = [
-  {
-    icon: "/images/window.svg",
-    title: "Lightning Fast",
-    description:
-      "Experience blazing-fast performance with our optimized infrastructure and cutting-edge technology stack.",
-  },
-  {
-    icon: "/images/profile.svg",
-    title: "Secure & Reliable",
-    description:
-      "Enterprise-grade security with 99.9% uptime guarantee. Your data is protected with industry-leading encryption.",
-  },
-  {
-    icon: "/images/electric-2.svg",
-    title: "Global Scale",
-    description:
-      "Deploy anywhere in the world with our distributed infrastructure. Scale seamlessly as you grow.",
-  },
-  {
-    icon: "/images/cloud.svg",
-    title: "Analytics & Insights",
-    description:
-      "Make data-driven decisions with comprehensive analytics and real-time insights into your operations.",
-  },
-];
-
 export function FeaturesSection() {
   return (
     <section id="problem" className="pb-20 md:pb-32">
