@@ -9,6 +9,8 @@ import { TrustSection } from "./_components/trust-section";
 import { ProblemSection } from "./_components/problem-section";
 import FeaturesTwoSection from "./_components/features-two-section";
 import OperationSection from "./_components/operation-section";
+import CaseStudySection from "./_components/case-study-section";
+import CalculatorSection from "./_components/calculator-section";
 
 export default function HomePage() {
   return (
@@ -21,6 +23,8 @@ export default function HomePage() {
         <FeaturesSection />
         <FeaturesTwoSection />
         <OperationSection />
+        <CaseStudySection />
+        <CalculatorSection />
         <AboutSection />
         <StatsSection />
         <CTASection />
