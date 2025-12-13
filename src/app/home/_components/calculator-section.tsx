@@ -4,9 +4,7 @@ import SectionHeader from "./section-header";
 import { Slider } from "@/components/ui/slider";
 import { Button } from "@/components/ui/button";
 
-type Props = {};
-
-export default function CalculatorSection(props: Props) {
+export default function CalculatorSection() {
   const [value, setValue] = React.useState(4);
 
   return (

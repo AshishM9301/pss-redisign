@@ -6,7 +6,6 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Check } from "lucide-react";
-import { Database, ArrowRightLeft, Zap, Cloud, Clock } from "lucide-react";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 

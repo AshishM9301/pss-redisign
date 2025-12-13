@@ -6,8 +6,6 @@ import {
   Carousel,
   CarouselContent,
   CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
   type CarouselApi,
 } from "@/components/ui/carousel";
 import { Card } from "@/components/ui/card";
@@ -43,7 +41,6 @@ export default function OperationCarousel({
     null,
   );
   const [currentIndex, setCurrentIndex] = React.useState(0);
-  const [totalItems, setTotalItems] = React.useState(0);
   const isInternalScrollRef = React.useRef(false);
   const isUserInteractionRef = React.useRef(false);
 
@@ -70,7 +67,6 @@ export default function OperationCarousel({
           isInternalScrollRef.current = false;
         });
       }
-      setTotalItems(carouselApi.scrollSnapList().length);
     };
 
     updateCarouselState();
@@ -81,6 +77,13 @@ export default function OperationCarousel({
       carouselApi.off("select", updateCarouselState); // Clean up on unmount
     };
   }, [carouselApi, setCurrentActive, operations]);
+
+  const scrollToIndex = React.useCallback(
+    (index: number) => {
+      carouselApi?.scrollTo(index);
+    },
+    [carouselApi],
+  );
 
   React.useEffect(() => {
     if (!carouselApi) return;
@@ -102,11 +105,7 @@ export default function OperationCarousel({
         autoplayPlugin.current.reset();
       }, 3000);
     }
-  }, [activeOperation, operations, carouselApi, currentIndex]);
-
-  const scrollToIndex = (index: number) => {
-    carouselApi?.scrollTo(index);
-  };
+  }, [activeOperation, operations, carouselApi, currentIndex, scrollToIndex]);
 
   return (
     <Carousel
@@ -125,60 +124,57 @@ export default function OperationCarousel({
       setApi={setCarouselApi}
     >
       <CarouselContent>
-        {operations &&
-          operations?.map((operation, index) => (
-            <CarouselItem key={operation.id}>
-              <Card className="flex flex-row rounded-none border border-stone-600 bg-transparent px-7 py-9">
-                <div className="relative flex flex-2">
-                  <Image
-                    src={operation.image}
-                    alt={operation.title}
-                    width={400}
-                    height={400}
-                    className="w-full object-cover"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col justify-end gap-3">
-                  <h3 className="text-2xl leading-8 font-semibold text-stone-50">
-                    <span
-                      dangerouslySetInnerHTML={{ __html: operation.title }}
-                    />
-                  </h3>
-                  <p className="text-base leading-6 font-medium text-stone-50">
-                    {operation.description}
-                  </p>
-                  {operation.benefits && (
-                    <ul className="flex h-auto list-disc flex-col gap-3 text-base leading-6 font-medium text-stone-50">
-                      {operation.benefits.map((benefit, benefitIndex) => (
-                        <li
-                          key={benefitIndex}
-                          className="flex items-center gap-2"
-                        >
-                          <Check className="size-4 text-[#F63A22]" />
-                          {benefit}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  {operation.actionButtonText && operation.actionButtonHref && (
-                    <Button
-                      variant="outline"
-                      asChild
-                      className="mt-4 flex justify-between rounded-none border-stone-500 bg-transparent px-2 text-stone-50"
-                    >
-                      <Link
-                        href={operation.actionButtonHref}
-                        className="px-0 text-base leading-6 font-medium text-stone-50"
+        {operations?.map((operation) => (
+          <CarouselItem key={operation.id}>
+            <Card className="flex flex-row rounded-none border border-stone-600 bg-transparent px-7 py-9">
+              <div className="relative flex flex-2">
+                <Image
+                  src={operation.image}
+                  alt={operation.title}
+                  width={400}
+                  height={400}
+                  className="w-full object-cover"
+                />
+              </div>
+              <div className="flex flex-1 flex-col justify-end gap-3">
+                <h3 className="text-2xl leading-8 font-semibold text-stone-50">
+                  <span dangerouslySetInnerHTML={{ __html: operation.title }} />
+                </h3>
+                <p className="text-base leading-6 font-medium text-stone-50">
+                  {operation.description}
+                </p>
+                {operation.benefits && (
+                  <ul className="flex h-auto list-disc flex-col gap-3 text-base leading-6 font-medium text-stone-50">
+                    {operation.benefits.map((benefit, benefitIndex) => (
+                      <li
+                        key={benefitIndex}
+                        className="flex items-center gap-2"
                       >
-                        {operation.actionButtonText}
-                        <ArrowRight className="size-4" />
-                      </Link>
-                    </Button>
-                  )}
-                </div>
-              </Card>
-            </CarouselItem>
-          ))}
+                        <Check className="size-4 text-[#F63A22]" />
+                        {benefit}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {operation.actionButtonText && operation.actionButtonHref && (
+                  <Button
+                    variant="outline"
+                    asChild
+                    className="mt-4 flex justify-between rounded-none border-stone-500 bg-transparent px-2 text-stone-50"
+                  >
+                    <Link
+                      href={operation.actionButtonHref}
+                      className="px-0 text-base leading-6 font-medium text-stone-50"
+                    >
+                      {operation.actionButtonText}
+                      <ArrowRight className="size-4" />
+                    </Link>
+                  </Button>
+                )}
+              </div>
+            </Card>
+          </CarouselItem>
+        ))}
       </CarouselContent>
     </Carousel>
   );

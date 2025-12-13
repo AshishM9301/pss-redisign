@@ -1,12 +1,9 @@
 import React from "react";
 import SectionHeader from "./section-header";
 import Image from "next/image";
-import { BadgeCheck, BadgeCheckIcon, Check, Shield } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { BadgeCheck, BadgeCheckIcon, Shield } from "lucide-react";
 
-type Props = {};
-
-const FeaturesTwoSection = (props: Props) => {
+const FeaturesTwoSection = () => {
   return (
     <section id="features-two" className="px-3">
       <div className="container mx-auto rounded-lg bg-[#161616] px-4 pb-6">

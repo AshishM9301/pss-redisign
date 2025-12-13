@@ -1,13 +1,4 @@
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Zap, Shield, Globe, BarChart3, Users, Lock } from "lucide-react";
 import SectionHeader from "./section-header";
-import Image from "next/image";
 import { ServicesBentoGrid } from "@/app/home/_components/services-bento-grid";
 
 export function FeaturesSection() {

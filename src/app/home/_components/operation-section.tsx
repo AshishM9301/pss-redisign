@@ -6,9 +6,7 @@ import { Button } from "@/components/ui/button";
 import OperationCarousel from "./operation-carousel";
 import { cn } from "@/lib/utils";
 
-type Props = {};
-
-const OperationSection = (props: Props) => {
+const OperationSection = () => {
   const [activeOperation, setActiveOperation] = useState<string>("operation-1");
   return (
     <section id="operation" className="py-20 md:py-32">

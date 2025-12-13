@@ -1,9 +1,6 @@
-import { Command } from "@/components/ui/command";
 import React from "react";
 
-type Props = {};
-
-export default function CaseStudySection(props: Props) {
+export default function CaseStudySection() {
   return (
     <section id="case-study" className="pb-20 md:pb-32">
       <div className="mx-auto flex max-w-4xl flex-row border border-stone-600 text-stone-50">
@@ -16,10 +13,10 @@ export default function CaseStudySection(props: Props) {
           </h2>
           <p className="text-base font-medium text-stone-50">
             The Pain: Drowning in patient billing tickets. The Fix: Deployed 50
-            HIPAA-trained "Hybrid-Shore" agents in 14 days.
+            HIPAA-trained &quot;Hybrid-Shore&quot; agents in 14 days.
           </p>
           <p className="rounded-md border border-orange-400 bg-[#441306]/20 p-3 text-base font-medium text-stone-50">
-            "PSS isn't a vendor. They are the reason we hit our Q4 targets."
+            &quot;PSS isn&apos;t a vendor. They are the reason we hit our Q4 targets.&quot;
             <br />— CIO, Fortune 1000 Firm
           </p>
         </div>
