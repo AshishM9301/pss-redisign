@@ -35,7 +35,7 @@ export function Footer() {
   return (
     <footer className="bg-[#161616] text-stone-50">
       <div className="container mx-auto px-4 py-12">
-        <div className="flex justify-between">
+        <div className="flex flex-col justify-between md:flex-row">
           <div className="">
             <h3 className="mb-4 text-lg font-semibold">
               {" "}
@@ -80,7 +80,7 @@ export function Footer() {
 
           <div className="self-end">
             {/* <h4 className="mb-4 text-sm font-semibold">Legal</h4> */}
-            <ul className="flex gap-12 space-y-2 text-sm">
+            <ul className="flex flex-col gap-4 text-sm md:flex-row md:gap-12">
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
                   <Link
