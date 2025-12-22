@@ -80,7 +80,7 @@ export function Footer() {
 
           <div className="self-end">
             {/* <h4 className="mb-4 text-sm font-semibold">Legal</h4> */}
-            <ul className="flex flex-col gap-4 text-sm md:flex-row md:gap-12">
+            <ul className="flex flex-wrap gap-6 text-sm md:gap-12">
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
                   <Link
