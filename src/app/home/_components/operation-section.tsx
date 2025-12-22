@@ -17,7 +17,7 @@ const OperationSection = () => {
           description=""
         />
 
-        <div className="flex justify-center gap-4">
+        <div className="flex justify-center gap-2 px-4 md:gap-4 md:px-0">
           {operations.map((operation) => (
             <OperationButton
               key={operation.id}

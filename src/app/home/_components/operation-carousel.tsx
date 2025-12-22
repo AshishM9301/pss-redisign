@@ -126,7 +126,7 @@ export default function OperationCarousel({
       <CarouselContent>
         {operations?.map((operation) => (
           <CarouselItem key={operation.id}>
-            <Card className="flex flex-row rounded-none border border-stone-600 bg-transparent px-7 py-9">
+            <Card className="flex h-[700px] flex-col justify-between rounded-none border border-stone-600 bg-transparent px-7 py-9 md:h-full md:flex-row">
               <div className="relative flex flex-2">
                 <Image
                   src={operation.image}

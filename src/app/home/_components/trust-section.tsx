@@ -9,7 +9,7 @@ export function TrustSection() {
           <h2 className="mb-4 text-center text-sm font-medium text-stone-50 sm:text-sm md:text-base">
             Trusted by Regulated Enterprises & Audited For Compliance
           </h2>
-          <div className="flex items-center justify-center gap-14">
+          <div className="flex flex-wrap items-center justify-center gap-14">
             <Image
               src="/images/iso-27001.png"
               alt="Trust Section"

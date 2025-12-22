@@ -9,13 +9,13 @@ export default function CalculatorSection() {
 
   return (
     <section id="calculator" className="container mx-auto px-3 pb-20 md:pb-32">
-      <div className="flex flex-col gap-4 rounded-md bg-[#161616] p-9">
+      <div className="flex flex-col gap-4 rounded-md bg-[#161616] p-4 md:p-9">
         <SectionHeader
           className="mb-10"
           title="See How Much You Are Overpaying"
           description="Adjust the slider to see annual savings vs. US hiring."
         />
-        <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 rounded-md bg-[#0c0c0c] p-9 text-stone-50">
+        <div className="mx-auto flex w-full max-w-2xl flex-col gap-5 rounded-md bg-[#0c0c0c] p-4 text-stone-50 md:p-9">
           <h4 className="text-center text-base font-medium">
             Number of Employees to Outsource :{" "}
             <span className="text-xl">{value}</span>

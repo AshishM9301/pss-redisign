@@ -5,10 +5,10 @@ import { BadgeCheck, BadgeCheckIcon, Shield } from "lucide-react";
 
 const FeaturesTwoSection = () => {
   return (
-    <section id="features-two" className="px-3">
-      <div className="container mx-auto rounded-lg bg-[#161616] px-4 pb-6">
+    <section id="features-two" className="px-1 md:px-3">
+      <div className="container mx-auto rounded-lg bg-[#161616] px-1 pb-6 md:px-4">
         <SectionHeader
-          className="max-w-xl pt-10 md:pt-16"
+          className="mb-4 max-w-xl pt-10 md:mb-16 md:pt-16"
           title={
             <>
               The Best of Both Worlds.
@@ -20,7 +20,7 @@ const FeaturesTwoSection = () => {
         />
 
         {/* Bento Grid */}
-        <div className="mt-10 flex flex-col gap-4 sm:mt-16 lg:flex-row">
+        <div className="flex flex-col gap-4 sm:mt-16 md:mt-10 lg:flex-row">
           {/* Left Side Container */}
           <div className="flex flex-col gap-4 lg:w-2/3">
             {/* Top Row - California Accountability with Lock */}
@@ -44,7 +44,7 @@ const FeaturesTwoSection = () => {
                   />
                 </div>
 
-                <div className="relative z-10 flex justify-between gap-6 p-4 sm:p-6">
+                <div className="relative z-10 flex flex-col-reverse justify-between gap-6 p-4 sm:p-6 md:flex-row">
                   {/* Text Content */}
                   <div className="flex max-w-md flex-col justify-center gap-5 self-end rounded-lg bg-[#0C0C0C]/80 p-5">
                     <div className="flex flex-col gap-2">

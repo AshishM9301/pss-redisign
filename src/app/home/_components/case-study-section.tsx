@@ -3,7 +3,7 @@ import React from "react";
 export default function CaseStudySection() {
   return (
     <section id="case-study" className="pb-20 md:pb-32">
-      <div className="mx-auto flex max-w-4xl flex-row border border-stone-600 text-stone-50">
+      <div className="mx-auto flex max-w-4xl flex-col border border-stone-600 text-stone-50 md:flex-row">
         <div className="mt-[15px] flex flex-1 flex-col gap-4 px-9 py-6">
           <h4 className="text-sm font-medium text-stone-50">
             Case Study: Tier-1 Healthcare Provider
@@ -16,7 +16,8 @@ export default function CaseStudySection() {
             HIPAA-trained &quot;Hybrid-Shore&quot; agents in 14 days.
           </p>
           <p className="rounded-md border border-orange-400 bg-[#441306]/20 p-3 text-base font-medium text-stone-50">
-            &quot;PSS isn&apos;t a vendor. They are the reason we hit our Q4 targets.&quot;
+            &quot;PSS isn&apos;t a vendor. They are the reason we hit our Q4
+            targets.&quot;
             <br />— CIO, Fortune 1000 Firm
           </p>
         </div>

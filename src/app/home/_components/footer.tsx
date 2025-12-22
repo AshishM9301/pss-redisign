@@ -36,8 +36,11 @@ export function Footer() {
     <footer className="bg-[#161616] text-stone-50">
       <div className="container mx-auto px-4 py-12">
         <div className="flex justify-between">
-          <div className="max-w-2xs">
-            <h3 className="mb-4 text-lg font-semibold">PSS Tech</h3>
+          <div className="">
+            <h3 className="mb-4 text-lg font-semibold">
+              {" "}
+              PSS Technology, Inc.
+            </h3>
             <p className="text-muted-foreground text-sm">
               Building the future of technology, one solution at a time.
             </p>
@@ -75,14 +78,14 @@ export function Footer() {
             </ul>
           </div> */}
 
-          <div className="max-w-2xs flex-1">
-            <h4 className="mb-4 text-sm font-semibold">Legal</h4>
-            <ul className="space-y-2 text-sm">
+          <div className="self-end">
+            {/* <h4 className="mb-4 text-sm font-semibold">Legal</h4> */}
+            <ul className="flex gap-12 space-y-2 text-sm">
               {footerLinks.legal.map((link) => (
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    className="text-stone-50 transition-colors hover:text-white/80"
                   >
                     {link.name}
                   </Link>
@@ -96,7 +99,8 @@ export function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <p className="text-muted-foreground text-sm">
-            © {new Date().getFullYear()} PSS Tech. All rights reserved.
+            © {new Date().getFullYear()} PSS Technology, Inc. All rights
+            reserved.
           </p>
           <div className="flex items-center gap-4">
             {socialLinks.map((social) => {
@@ -105,7 +109,7 @@ export function Footer() {
                 <Link
                   key={social.name}
                   href={social.href}
-                  className="text-muted-foreground hover:text-foreground transition-colors"
+                  className="text-stone-50 transition-colors hover:text-white/80"
                   aria-label={social.name}
                 >
                   <Icon className="size-5" />

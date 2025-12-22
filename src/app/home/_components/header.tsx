@@ -37,7 +37,7 @@ export function Header() {
       </div>
 
       <div className="px-1.5 pb-2 lg:px-3">
-        <div className="flex items-center justify-between gap-4 rounded-sm bg-white px-1.5 py-2 lg:px-3">
+        <div className="flex items-center justify-between gap-4 rounded-sm bg-[#e2fdfd] px-1.5 py-2 lg:px-3">
           {/* Logo */}
           <Link href="/home" className="flex items-center space-x-2">
             <div className="flex items-center gap-2">
@@ -54,7 +54,7 @@ export function Header() {
           {/* Right Side - Phone & CTA */}
           <div className="flex items-center gap-4">
             {/* Phone Number */}
-            <div className="flex items-center gap-2 text-[#0a0a0a]">
+            <div className="hidden items-center gap-2 text-[#0a0a0a] md:flex">
               <Phone className="size-4" />
               <span className="text-sm font-bold">+1 (408)-556-9522</span>
             </div>
