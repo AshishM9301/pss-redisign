@@ -3,12 +3,13 @@ import { cn } from "@/lib/utils";
 
 type Props = {
   title: React.ReactNode;
-  description: string;
+  description: React.ReactNode;
   className?: string;
   textClassName?: string;
 };
 
 const SectionHeader = (props: Props) => {
+  const description = props.description;
   return (
     <div className={cn("mx-auto mb-16 max-w-md", props.className)}>
       <h2 className="mb-4 text-center text-3xl leading-none font-medium text-white sm:text-4xl md:text-5xl">
@@ -20,7 +21,7 @@ const SectionHeader = (props: Props) => {
           props.textClassName,
         )}
       >
-        <span className="">{props.description}</span>
+        {description}
       </p>
     </div>
   );

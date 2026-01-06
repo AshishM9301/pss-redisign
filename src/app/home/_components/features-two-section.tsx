@@ -1,5 +1,5 @@
 import React from "react";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import Image from "next/image";
 import { BadgeCheck, BadgeCheckIcon, Shield } from "lucide-react";
 

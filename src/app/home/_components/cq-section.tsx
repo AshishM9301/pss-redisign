@@ -1,5 +1,5 @@
 import React from "react";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import {
   Accordion,
   AccordionContent,

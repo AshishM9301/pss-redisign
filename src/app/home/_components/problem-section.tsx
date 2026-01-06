@@ -6,7 +6,7 @@ import {
 } from "@/components/ui/card";
 import Image from "next/image";
 import React from "react";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 
 const problems = [
   {

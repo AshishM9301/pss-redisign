@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import { Button } from "@/components/ui/button";
 import OperationCarousel from "./operation-carousel";
 import { cn } from "@/lib/utils";

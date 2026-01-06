@@ -1,6 +1,6 @@
 "use client";
 import * as React from "react";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import { Slider } from "@/components/ui/slider";
 import { Button } from "@/components/ui/button";
 

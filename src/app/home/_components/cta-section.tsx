@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {

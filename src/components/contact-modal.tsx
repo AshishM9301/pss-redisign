@@ -1,12 +1,6 @@
 "use client";
 
-import {
-  Dialog,
-  DialogContent,
-  DialogHeader,
-  DialogTitle,
-  DialogClose,
-} from "./ui/dialog";
+import { Dialog, DialogContent, DialogTitle, DialogClose } from "./ui/dialog";
 import React from "react";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
@@ -186,7 +180,7 @@ const ContactModal = (props: Props) => {
                       htmlFor="recaptcha"
                       className="cursor-pointer text-sm text-white"
                     >
-                      I'm not a robot
+                      I&apos;m not a robot
                     </Label>
                   </div>
                   <div className="flex items-center gap-1 text-xs text-gray-400">

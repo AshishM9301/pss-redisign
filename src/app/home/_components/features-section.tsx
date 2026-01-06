@@ -1,4 +1,4 @@
-import SectionHeader from "./section-header";
+import SectionHeader from "../../_components/section-header";
 import { ServicesBentoGrid } from "@/app/home/_components/services-bento-grid";
 
 export function FeaturesSection() {
