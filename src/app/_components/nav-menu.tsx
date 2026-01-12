@@ -54,7 +54,7 @@ const navItems = [
         name: "Digital Transformation",
         href: "/services/digital-transformation",
       },
-      { name: "Cloud Services", href: "/services/cloud-services" },
+      // { name: "Cloud Services", href: "/services/cloud-services" },
       // { name: "Search Engine Optimization", href: "/services/seo" },
     ],
   },
