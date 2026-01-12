@@ -1,8 +1,6 @@
 import SectionHeader from "@/app/_components/section-header";
-import { BookIcon, Brain, Globe, ServerIcon, ZapIcon } from "lucide-react";
+import { Brain, Globe, ZapIcon } from "lucide-react";
 import React from "react";
-
-type Props = {};
 
 const keyCompetencies = [
   "Integrated service offerings for end-to-end global applications lifecycle management",
@@ -36,7 +34,7 @@ const keyPoints = [
   },
 ];
 
-const ApplicationModernizationSection = (props: Props) => {
+const ApplicationModernizationSection = () => {
   return (
     <section className="container mx-auto px-4 py-10">
       <SectionHeader
@@ -50,7 +48,7 @@ const ApplicationModernizationSection = (props: Props) => {
       <div className="mt-12 flex flex-col gap-4 text-base font-medium text-stone-50">
         <h2 className="mt-6 text-2xl font-bold text-white">Overview</h2>
         <p>
-          PSS Technology's{" "}
+          PSS Technology&apos;s{" "}
           <span className="text-orange-500">workflow software</span> portfolio
           revolutionizes how enterprises handle information—capturing, storing,
           managing, sharing, finding, and delivering data with unmatched

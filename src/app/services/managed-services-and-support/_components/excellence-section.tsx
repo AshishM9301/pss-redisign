@@ -3,9 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import React from "react";
 import { BsDatabaseFillGear, BsGraphUp } from "react-icons/bs";
 import { IoInfiniteOutline, IoShieldCheckmarkSharp } from "react-icons/io5";
-type Props = {};
-
-const ExcellenceSection = (props: Props) => {
+const ExcellenceSection = () => {
   const excellence = [
     {
       id: 1,

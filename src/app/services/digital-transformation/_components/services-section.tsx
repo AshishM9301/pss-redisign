@@ -1,13 +1,11 @@
 import SectionHeader from "@/app/_components/section-header";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ServerIcon, Calculator, Mail, Settings, Check } from "lucide-react";
+import { ServerIcon, Calculator, Mail, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import React from "react";
 import { BsGearWideConnected } from "react-icons/bs";
 
-type Props = {};
-
-const ServicesSection = (props: Props) => {
+const ServicesSection = () => {
   const services = [
     {
       id: 1,

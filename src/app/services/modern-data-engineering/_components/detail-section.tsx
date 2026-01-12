@@ -1,9 +1,7 @@
-import SectionHeader from "@/app/_components/section-header";
 import { Card } from "@/components/ui/card";
-import { BubblesIcon, CloudUpload } from "lucide-react";
-import React, { Children } from "react";
+import { CloudUpload } from "lucide-react";
+import React from "react";
 import { PiLightbulbFill } from "react-icons/pi";
-type Props = {};
 
 const details = [
   {
@@ -38,7 +36,7 @@ const Icon = ({ children }: { children: React.ReactNode }) => {
   return <div className="flex items-center justify-center">{children}</div>;
 };
 
-const DetailsSection = (props: Props) => {
+const DetailsSection = () => {
   return (
     <section
       id="details"

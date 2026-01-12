@@ -1,9 +1,7 @@
 import SectionHeader from "@/app/_components/section-header";
 import React from "react";
 import { GoDotFill } from "react-icons/go";
-type Props = {};
-
-const ServiceSection = (props: Props) => {
+const ServiceSection = () => {
   const services = [
     "Promotion Channel",
     "Audience Reach",

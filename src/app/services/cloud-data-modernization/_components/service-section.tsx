@@ -4,9 +4,7 @@ import { Check } from "lucide-react";
 import Image from "next/image";
 import React from "react";
 
-type Props = {};
-
-const ServicesSection = (props: Props) => {
+const ServicesSection = () => {
   const services = [
     {
       id: 1,

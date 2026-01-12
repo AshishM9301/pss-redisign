@@ -1,10 +1,6 @@
-import { AspectRatio } from "@/components/ui/aspect-ratio";
-import Image from "next/image";
 import React from "react";
 
-type Props = {};
-
-const BannerSection = (props: Props) => {
+const BannerSection = () => {
   return (
     <section id="banner" className="container mx-auto px-6 py-20">
       <div className="flex gap-1">

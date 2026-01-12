@@ -1,5 +1,4 @@
 import React from "react";
-import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import {
   InputGroup,
@@ -7,7 +6,6 @@ import {
   InputGroupInput,
 } from "@/components/ui/input-group";
 import { Building2, Mail, User } from "lucide-react";
-import { Label } from "@radix-ui/react-label";
 import { cn } from "@/lib/utils";
 
 type Props = {

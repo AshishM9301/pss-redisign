@@ -1,13 +1,10 @@
 import SectionHeader from "@/app/_components/section-header";
-import Image from "next/image";
 import React from "react";
 import { VscAzure } from "react-icons/vsc";
-import { FaAws, FaDigitalOcean, FaGoogle } from "react-icons/fa6";
+import { FaAws, FaDigitalOcean } from "react-icons/fa6";
 import { DiGoogleCloudPlatform } from "react-icons/di";
 
-type Props = {};
-
-const LegacySection = (props: Props) => {
+const LegacySection = () => {
   const legacySystems = [
     {
       id: 1,

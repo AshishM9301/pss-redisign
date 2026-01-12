@@ -5,9 +5,7 @@ import Image from "next/image";
 import React from "react";
 import { IoLogoAndroid } from "react-icons/io";
 
-type Props = {};
-
-const IosSection = (props: Props) => {
+const IosSection = () => {
   const offers = [
     {
       id: 1,

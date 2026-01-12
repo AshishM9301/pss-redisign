@@ -6,8 +6,6 @@ import {
 } from "@/components/ui/card";
 import React from "react";
 
-type Props = {};
-
 const SaaSIcon = (props: React.SVGProps<SVGSVGElement>) => {
   return (
     <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" {...props}>
@@ -202,7 +200,7 @@ const GlobalDeliveryExcellenceIcon = (props: React.SVGProps<SVGSVGElement>) => {
   );
 };
 
-const DetailsSection = (props: Props) => {
+const DetailsSection = () => {
   const details = [
     {
       id: "saas-ecosystems",

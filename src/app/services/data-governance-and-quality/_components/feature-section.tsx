@@ -3,9 +3,7 @@ import { Card } from "@/components/ui/card";
 import { BookOpen, Gauge, Cloud, Tag, Link2, GitBranch } from "lucide-react";
 import React from "react";
 
-type Props = {};
-
-const FeatureSection = (props: Props) => {
+const FeatureSection = () => {
   const frameworks = [
     {
       id: 1,

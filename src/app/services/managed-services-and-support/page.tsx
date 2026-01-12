@@ -3,9 +3,7 @@ import { HeroSection } from "./_components/hero-section";
 import ExcellenceSection from "./_components/excellence-section";
 import ContactSection from "../modern-data-engineering/_components/contact-section";
 
-type Props = {};
-
-const ManagedServicesAndSupportPage: React.FC<Props> = () => {
+const ManagedServicesAndSupportPage: React.FC = () => {
   return (
     <section className="flex min-h-screen flex-col">
       <main className="flex-1">
